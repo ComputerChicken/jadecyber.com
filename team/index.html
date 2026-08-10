@@ -4,27 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="../styles.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <title>Jade Cyber</title>
 </head>
-<body id="body" style="overflow: hidden;">
-    <div id="idek" style="z-index: 1000; position: relative;">
+<body id="body">
+    <div id="binary-rain"></div>
+    <div class="idek" style="z-index: 1000; position: relative;">
         <div style="display: flex; align-items: center; height: 50px; position: absolute; top: 0; left: 0;">
-            <img id="home-button" src="/logo.png" onclick="window.location = '/'">
+            <img class="logo" id="home-button" src="/logo.png" onclick="window.location = '/'">
         </div>
         <div id="top-bar">
             <div class="top-option" onclick="window.location='/rates'">Rates</div>
             <div class="top-option" onclick="window.location='/clients'">Clients</div>
         <div class="top-option" onclick="window.location='/team'">Our Team</div>
         </div>
-        <div class="centerh">
-            <img style="position: absolute; top: 100px; height: 100px;" src="/logo.png">
-        </div>
-        <div class="centerh" style="align-items: center; height: 100vh;">
-            <div class="section" id="our-team" style="width: 20vw;">
-                <div class="g-text" style="font-family: 'Space Grotesk', sans-serif; font-size: 40px;">Our Team</div>
-                <div>Our team consists entirely of the most dedicated individuals who are committed to ensure that you have the best cybersecurity experience possible. Our IT Specialists are the best of the best, all certified with a minimum of A+ and PCEP. We are the best.</div>
+
+        <div class="centerh" style="align-items: center; flex-direction: column; padding-top: 100px;">
+            <div class="g-text" style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 750;">Our Team</div>
+            <div style="font-size: 18px; margin-top: 10px; max-width: 600px; text-align: center;">Our team consists entirely of the most dedicated individuals who are committed to ensure that you have the best cybersecurity experience possible.</div>
+            <div class="team-card-grid">
+                <div class="team-card">
+                    <img src="https://media.licdn.com/dms/image/v2/D5603AQGi7eD5c9lN2g/profile-displayphoto-scale_400_400/B56Z9x7G3ZKcAg-/0/1784322751759?e=1787788800&v=beta&t=gjySqZ_K-3azdrc57IJnvvy5c0ligFcpGObilMU7css" alt="Team member">
+                    <div class="team-name">Darragh Bennett</div>
+                    <div class="team-role">CEO & Founder</div>
+                    <div class="team-bio">Leading our cybersecurity vision, junior in highschool with several cyber oriented certifications, notably CCST and A+.</div>
+                </div>
+                <div class="team-card">
+                    <img src="/images/rahul.png" alt="Team member">
+                    <div class="team-name">Rahul Agarwal</div>
+                    <div class="team-role">Web Developer</div>
+                    <div class="team-bio">Rahul is an experienced full stack developer, capable of creating astounding frontend and backend software.</div>
+                </div>
+                <div class="team-card">
+                    <img src="/images/halston.jpg" alt="Team member">
+                    <div class="team-name">Halston Kueper</div>
+                    <div class="team-role">Security Tester</div>
+                    <div class="team-bio">Our most experienced penetration tester and security specialist, with several crucial certifications and outstanding abilities.</div>
+                </div>
+                <div class="team-card">
+                    <img src="/images/finn.jpg" alt="Team member">
+                    <div class="team-name">Finnegan Bennett</div>
+                    <div class="team-role">CMO</div>
+                    <div class="team-bio">Our marketing and communications lead, in charge of customer support and outreach, here from the very beginning of Jade Cyber.</div>
+                </div>
             </div>
         </div>
     </div>
 </body>
+<script src="/src/binaryRain.js"></script>
 </html>
