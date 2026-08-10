@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="../styles.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
     <title>Jade Cyber</title>
 </head>
 <body id="body" style="overflow: visible;">
+    <div id="binary-rain"></div>
     <div id="idek">
     <div style="display: flex; align-items: center; height: 50px; position: absolute; top: 0; left: 0;">
         <img id="home-button" src="/logo.png" onclick="window.location = '/'">
@@ -19,7 +21,7 @@
     </div>
     
     <div class="centerh flyin g-text" style="width:100%; margin-top:75px; margin-bottom:25px; font-weight: 750; font-size: 30px; font-family: 'Space Grotesk', sans-serif;">
-        Web Developement
+        Web Development
     </div>
     <div class="centerh price-container">
         <div class="price flyin" style="margin-top: 50px; transition-delay: 0.3s;">
@@ -134,4 +136,5 @@
         window.location.href = url.toString();
     }
 </script>
+<script src="/src/binaryRain.js"></script>
 </html>
