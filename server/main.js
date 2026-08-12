@@ -2,6 +2,10 @@ const express = require('express');
 const fs = require('node:fs/promises');
 const cors = require('cors');
 
+require('dotenv').config();
+
+console.log(process.env.PORT);
+
 const app = express();
 const port = 21478;
 
@@ -14,8 +18,8 @@ const nodemailer = require('nodemailer');
 const transporter = nodemailer.createTransport({
   service: 'gmail',
   auth: {
-    user: 'thedarraghbennett@gmail.com',
-    pass: 'oisrgbmluuwarmpv'
+    user: process.env.EMAIL,
+    pass: process.env.PASSWORD
   }
 });
 

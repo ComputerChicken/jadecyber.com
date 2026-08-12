@@ -33,6 +33,7 @@
         </div>
     </div>
 </body>
+<script src="/config.js"></script>
 <script>
     const queryString = window.location.search;
     const urlParams = new URLSearchParams(queryString);
@@ -40,7 +41,7 @@
     document.getElementById("selected").textContent = plan
     
     async function sumbit() {
-        const url = 'https://api2.darraghbennett.com/submit';
+        const url = window.APP_CONFIG.API_URL + '/submit';
 
         let stop = false;
 
